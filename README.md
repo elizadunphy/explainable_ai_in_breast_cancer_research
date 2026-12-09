@@ -223,7 +223,7 @@ The models distinguish between existing tumour tissue types. They do not predict
 
 ## ✅ Project Status
 
-Completed – December 2026.
+Completed December 2026.
 
 This is an independent exploratory research and portfolio project and is not intended for clinical use.
 
