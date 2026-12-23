@@ -82,7 +82,9 @@ PCA and K-means clustering showed partial separation between primary breast tumo
 
 Results represent mean scores across five-fold patient-grouped cross-validation.
 
-Logistic regression performed better across all five evaluation metrics. These results represent internal validation and should not be interpreted as evidence of clinical reliability.
+Logistic regression performed better across all five evaluation metrics. However, the high classification accuracy should be interpreted with caution given the small patient population and the large number of gene features available for analysis.
+
+These results reflect internal validation within this dataset. Independent external validation would be required to assess whether the models perform consistently in other patient populations.
 
 ![Classification Model Performance](figures/05_classification_performance.png)
 
